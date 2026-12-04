@@ -1,0 +1,1419 @@
+
+/* =========================================
+   SMART CAMPUS DASHBOARD
+   Modern CSS: Theming, Motion & Dark Mode
+========================================= */
+
+
+/* =========================================
+   1. CSS DESIGN TOKENS
+========================================= */
+
+:root {
+
+    /* COLORS */
+
+    --primary-color: #635bdb;
+    --secondary-color: #8b83f5;
+
+    --bg-color: #f4f5fb;
+    --card-bg: #ffffff;
+
+    --text-color: #252542;
+    --muted-color: #77778e;
+
+    --border-color: #e7e7f0;
+
+    --accent-color: #f0a43a;
+
+    /* SPACING */
+
+    --spacing-xs: 8px;
+    --spacing-sm: 15px;
+    --spacing-md: 25px;
+    --spacing-lg: 40px;
+
+    /* SHADOWS */
+
+    --shadow: 0 5px 20px rgba(50, 50, 100, 0.07);
+
+    --hover-shadow: 0 12px 30px rgba(99, 91, 219, 0.16);
+
+    /* OTHER */
+
+    --radius: 16px;
+
+    --transition: 0.3s ease;
+
+}
+
+
+/* =========================================
+   2. DARK THEME
+========================================= */
+
+[data-theme="dark"] {
+
+    --primary-color: #a59cff;
+    --secondary-color: #8076e8;
+
+    --bg-color: #151525;
+    --card-bg: #222238;
+
+    --text-color: #f2f2ff;
+    --muted-color: #b0b0c8;
+
+    --border-color: #383850;
+
+    --accent-color: #ffc16b;
+
+    --shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+
+    --hover-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+
+    color-scheme: dark;
+
+}
+
+
+/* =========================================
+   3. GLOBAL STYLING
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    background-color: var(--bg-color);
+
+    color: var(--text-color);
+
+    transition:
+        background-color var(--transition),
+        color var(--transition);
+
+    min-height: 100vh;
+
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   4. HEADER
+========================================= */
+
+.header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 18px 7%;
+
+    background: var(--card-bg);
+
+    border-bottom: 1px solid var(--border-color);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    transition:
+        background-color var(--transition),
+        border-color var(--transition);
+
+}
+
+
+/* LOGO */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+.logo-icon {
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 25px;
+
+    background: rgba(99, 91, 219, 0.12);
+
+    border-radius: 12px;
+
+}
+
+.logo-text h2 {
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+}
+
+.logo-text span {
+
+    font-size: 11px;
+
+    color: var(--muted-color);
+
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+}
+
+.navbar a {
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    color: var(--muted-color);
+
+    transition: color var(--transition);
+
+}
+
+.navbar a:hover,
+.navbar a.active {
+
+    color: var(--primary-color);
+
+}
+
+
+/* THEME TOGGLE */
+
+.theme-toggle {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 11px 18px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: var(--primary-color);
+
+    color: white;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition:
+        transform var(--transition),
+        background-color var(--transition);
+
+}
+
+.theme-toggle:hover {
+
+    transform: scale(1.05);
+
+}
+
+.theme-toggle:active {
+
+    transform: scale(0.96);
+
+}
+
+
+/* =========================================
+   5. MAIN CONTAINER
+========================================= */
+
+.main-container {
+
+    width: 86%;
+
+    max-width: 1250px;
+
+    margin: auto;
+
+}
+
+
+/* =========================================
+   6. WELCOME / HERO SECTION
+========================================= */
+
+.welcome-section {
+
+    margin-top: 55px;
+
+    padding: 55px 60px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 35px;
+
+    background: linear-gradient(
+        120deg,
+        #635bdb,
+        #9188f5
+    );
+
+    border-radius: 25px;
+
+    color: white;
+
+    overflow: hidden;
+
+    position: relative;
+
+}
+
+.welcome-content {
+
+    max-width: 600px;
+
+    flex: 1;
+
+}
+
+.welcome-tag {
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+
+    opacity: 0.85;
+
+}
+
+.welcome-content h1 {
+
+    font-size: clamp(32px, 5vw, 48px);
+
+    line-height: 1.25;
+
+    font-weight: 800;
+
+}
+
+.welcome-content h1 span {
+
+    color: #e4e0ff;
+
+}
+
+.welcome-description {
+
+    margin-top: 18px;
+
+    max-width: 500px;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    opacity: 0.9;
+
+}
+
+.explore-btn {
+
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 13px 23px;
+
+    border-radius: 8px;
+
+    background: white;
+
+    color: #635bdb;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition);
+
+}
+
+.explore-btn:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+}
+
+
+/* HERO IMAGE */
+
+.welcome-illustration {
+
+    width: 38%;
+
+    max-width: 380px;
+
+    flex-shrink: 0;
+
+}
+
+.hero-image {
+
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 22px;
+
+    border: 4px solid rgba(255,255,255,0.25);
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+
+    transition: transform 0.4s ease;
+
+}
+
+.hero-image:hover {
+
+    transform: scale(1.04);
+
+}
+
+
+/* =========================================
+   7. DASHBOARD SECTION
+========================================= */
+
+.dashboard-section {
+
+    margin-top: 65px;
+
+}
+
+.section-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 28px;
+
+}
+
+.section-subtitle {
+
+    color: var(--primary-color);
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+
+}
+
+.section-heading h2,
+.info-heading h2 {
+
+    font-size: 27px;
+
+    font-weight: 700;
+
+}
+
+
+/* LIVE STATUS */
+
+.live-status {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: var(--muted-color);
+
+    font-size: 12px;
+
+}
+
+.status-dot {
+
+    width: 9px;
+
+    height: 9px;
+
+    background: #2ecc71;
+
+    border-radius: 50%;
+
+    animation: pulse 1.8s infinite;
+
+}
+
+
+/* =========================================
+   8. DASHBOARD CARD CONTAINER
+========================================= */
+
+.card-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 22px;
+
+    container-type: inline-size;
+
+    container-name: dashboard;
+
+}
+
+
+/* =========================================
+   9. DASHBOARD CARDS
+========================================= */
+
+.dashboard-card {
+
+    padding: 22px;
+
+    background: var(--card-bg);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: 390px;
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        background-color var(--transition),
+        border-color var(--transition);
+
+    animation: cardEntrance 0.7s ease both;
+
+}
+
+
+/* ENTRANCE ANIMATION DELAYS */
+
+.dashboard-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.dashboard-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.dashboard-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.dashboard-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+
+/* CARD HOVER */
+
+.dashboard-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: var(--hover-shadow);
+
+    border-color: var(--primary-color);
+
+}
+
+
+/* =========================================
+   10. CARD IMAGES
+========================================= */
+
+.card-image {
+
+    width: 100%;
+
+    height: 145px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+
+    transition: transform 0.4s ease;
+
+}
+
+.dashboard-card:hover .card-image {
+
+    transform: scale(1.02);
+
+}
+
+
+/* =========================================
+   11. CARD TOP SECTION
+========================================= */
+
+.card-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+
+}
+
+.card-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 14px;
+
+    font-size: 23px;
+
+}
+
+.purple-icon {
+    background: #eeeaff;
+}
+
+.blue-icon {
+    background: #e5f1ff;
+}
+
+.orange-icon {
+    background: #fff0df;
+}
+
+.green-icon {
+    background: #e2f8ed;
+}
+
+.card-label {
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    color: var(--muted-color);
+
+}
+
+
+/* =========================================
+   12. CARD CONTENT
+========================================= */
+
+.dashboard-card h3 {
+
+    font-size: 18px;
+
+    margin-bottom: 12px;
+
+}
+
+.dashboard-card p {
+
+    font-size: 12px;
+
+    line-height: 1.9;
+
+    color: var(--muted-color);
+
+    flex-grow: 1;
+
+}
+
+
+/* CARD INFO */
+
+.card-info {
+
+    margin-top: 17px;
+
+    margin-bottom: 18px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    color: var(--primary-color);
+
+}
+
+.important {
+
+    color: #e49b34;
+
+}
+
+
+/* CARD LINK */
+
+.card-link {
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    color: var(--primary-color);
+
+    transition: letter-spacing var(--transition);
+
+}
+
+.card-link:hover {
+
+    letter-spacing: 0.5px;
+
+}
+
+
+/* =========================================
+   13. HAS SELECTOR
+========================================= */
+
+/* Highlight announcement card */
+
+.dashboard-card:has(.important) {
+
+    border-top: 4px solid #f0a43a;
+
+}
+
+.dashboard-card:has(.important):hover {
+
+    background: color-mix(
+        in srgb,
+        var(--card-bg),
+        #f0a43a 5%
+    );
+
+}
+
+
+/* =========================================
+   14. CONTAINER QUERIES
+========================================= */
+
+@container dashboard (max-width: 1000px) {
+
+    .dashboard-card {
+
+        padding: 18px;
+
+    }
+
+    .dashboard-card h3 {
+
+        font-size: 16px;
+
+    }
+
+    .card-image {
+
+        height: 130px;
+
+    }
+
+}
+
+@container dashboard (max-width: 600px) {
+
+    .dashboard-card {
+
+        min-height: 340px;
+
+    }
+
+    .card-icon {
+
+        width: 43px;
+
+        height: 43px;
+
+        font-size: 20px;
+
+    }
+
+}
+
+
+/* =========================================
+   15. ADDITIONAL INFORMATION
+========================================= */
+
+.info-section {
+
+    margin-top: 75px;
+
+    margin-bottom: 70px;
+
+}
+
+.info-heading {
+
+    margin-bottom: 25px;
+
+}
+
+
+/* INFORMATION GRID */
+
+.info-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 18px;
+
+}
+
+
+/* INFORMATION BOX */
+
+.info-box {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 22px;
+
+    background: var(--card-bg);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 13px;
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition);
+
+}
+
+.info-box:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: var(--hover-shadow);
+
+}
+
+
+/* INFORMATION IMAGES */
+
+.info-image {
+
+    width: 85px;
+
+    height: 85px;
+
+    min-width: 85px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    transition: transform 0.3s ease;
+
+}
+
+.info-box:hover .info-image {
+
+    transform: scale(1.07);
+
+}
+
+
+/* INFORMATION TEXT */
+
+.info-box h3 {
+
+    font-size: 15px;
+
+    margin-bottom: 5px;
+
+}
+
+.info-box p {
+
+    font-size: 12px;
+
+    color: var(--muted-color);
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================
+   16. FOOTER
+========================================= */
+
+.footer {
+
+    background: var(--card-bg);
+
+    border-top: 1px solid var(--border-color);
+
+    padding: 35px 20px;
+
+    text-align: center;
+
+}
+
+.footer h3 {
+
+    font-size: 17px;
+
+    margin-bottom: 10px;
+
+}
+
+.footer p {
+
+    font-size: 12px;
+
+    color: var(--muted-color);
+
+}
+
+.copyright {
+
+    margin-top: 18px;
+
+}
+
+
+/* =========================================
+   17. KEYFRAME ANIMATIONS
+========================================= */
+
+@keyframes cardEntrance {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+@keyframes pulse {
+
+    0% {
+
+        box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.5);
+
+    }
+
+    70% {
+
+        box-shadow: 0 0 0 9px rgba(46, 204, 113, 0);
+
+    }
+
+    100% {
+
+        box-shadow: 0 0 0 0 rgba(46, 204, 113, 0);
+
+    }
+
+}
+
+
+/* =========================================
+   18. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .header {
+
+        padding: 15px 4%;
+
+    }
+
+    .main-container {
+
+        width: 92%;
+
+    }
+
+    .card-container {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .welcome-section {
+
+        padding: 40px;
+
+    }
+
+    .welcome-illustration {
+
+        width: 40%;
+
+    }
+
+    .hero-image {
+
+        height: 220px;
+
+    }
+
+}
+
+
+/* =========================================
+   19. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 650px) {
+
+    .header {
+
+        flex-wrap: wrap;
+
+        gap: 18px;
+
+    }
+
+    .logo-text h2 {
+
+        font-size: 15px;
+
+    }
+
+    .navbar {
+
+        order: 3;
+
+        width: 100%;
+
+        justify-content: center;
+
+        gap: 20px;
+
+    }
+
+    .navbar a {
+
+        font-size: 12px;
+
+    }
+
+    .theme-toggle {
+
+        padding: 9px 12px;
+
+        font-size: 11px;
+
+    }
+
+    .welcome-section {
+
+        margin-top: 30px;
+
+        padding: 35px 25px;
+
+        text-align: center;
+
+        justify-content: center;
+
+    }
+
+    .welcome-content h1 {
+
+        font-size: 32px;
+
+    }
+
+    .welcome-description {
+
+        font-size: 12px;
+
+    }
+
+    .welcome-illustration {
+
+        display: none;
+
+    }
+
+    .section-heading {
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+        flex-direction: column;
+
+    }
+
+    .section-heading h2,
+    .info-heading h2 {
+
+        font-size: 22px;
+
+    }
+
+    .card-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .dashboard-card {
+
+        min-height: 360px;
+
+    }
+
+    .card-image {
+
+        height: 180px;
+
+    }
+
+    .info-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .info-box {
+
+        padding: 17px;
+
+    }
+
+    .info-image {
+
+        width: 70px;
+
+        height: 70px;
+
+        min-width: 70px;
+
+    }
+
+}
+
+
+/* =========================================
+   20. REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+    .hero-image:hover,
+    .dashboard-card:hover,
+    .info-box:hover,
+    .dashboard-card:hover .card-image,
+    .info-box:hover .info-image {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* =========================================
+   DEDICATED CLUBS AND SERVICES SECTIONS
+========================================= */
+
+.content-section {
+    margin-top: 75px;
+    margin-bottom: 70px;
+    scroll-margin-top: 110px;
+}
+
+/* CLUB GRID */
+
+.club-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.content-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition);
+}
+
+.content-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--hover-shadow);
+}
+
+.content-card img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+}
+
+.content-card-body {
+    padding: 20px;
+}
+
+.content-tag {
+    display: inline-block;
+    color: var(--primary-color);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.content-card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.content-card p {
+    color: var(--muted-color);
+    font-size: 12px;
+    line-height: 1.8;
+    min-height: 85px;
+    margin-bottom: 15px;
+}
+
+
+/* SERVICES GRID */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.service-box {
+    padding: 28px 22px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition);
+}
+
+.service-box:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--hover-shadow);
+    border-color: var(--primary-color);
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(99, 91, 219, 0.12);
+    border-radius: 14px;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.service-box h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.service-box p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--muted-color);
+    min-height: 85px;
+    margin-bottom: 15px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .club-grid,
+    .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .club-grid,
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .content-card img {
+        height: 200px;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .content-card:hover,
+    .service-box:hover {
+        transform: none;
+    }
+}
+
+
+/* =========================================
+   END OF SMART CAMPUS DASHBOARD CSS
+========================================= */

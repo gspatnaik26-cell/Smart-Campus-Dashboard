@@ -1,0 +1,650 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Smart Campus Dashboard - Explore university events, student clubs, announcements and campus services.">
+
+    <title>Smart Campus Dashboard</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body data-theme="light">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+            <div class="logo-icon">🎓</div>
+
+            <div class="logo-text">
+                <h2>Smart Campus</h2>
+                <span>University Dashboard</span>
+            </div>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="#home" class="active">Home</a>
+
+            <a href="#events">Events</a>
+
+            <a href="#clubs-section">Clubs</a>
+
+            <a href="#services-section">Services</a>
+
+        </nav>
+
+
+        <!-- THEME TOGGLE -->
+
+        <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+        >
+
+            <span id="themeIcon" aria-hidden="true">🌙</span>
+            <span id="themeText">Dark Mode</span>
+
+        </button>
+
+    </header>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main id="home" class="main-container">
+
+
+        <!-- ================= WELCOME SECTION ================= -->
+
+        <section class="welcome-section">
+
+            <div class="welcome-content">
+
+                <p class="welcome-tag">
+                    WELCOME TO YOUR CAMPUS
+                </p>
+
+                <h1>
+                    Your Campus,<br>
+                    <span>Your Community.</span>
+                </h1>
+
+                <p class="welcome-description">
+
+                    Stay connected with campus events, student clubs,
+                    important announcements and university services
+                    all in one place.
+
+                </p>
+
+                <a href="#dashboard" class="explore-btn">
+
+                    Explore Dashboard →
+
+                </a>
+
+            </div>
+
+
+            <!-- HERO IMAGE -->
+
+            <div class="welcome-illustration">
+
+                <img
+                    src="images/campus-hero.jpeg"
+                    alt="Beautiful university campus"
+                    class="hero-image"
+                    fetchpriority="high"
+                >
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= DASHBOARD SECTION ================= -->
+
+        <section id="dashboard" class="dashboard-section">
+
+
+            <!-- SECTION HEADING -->
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-subtitle">
+                        CAMPUS AT A GLANCE
+                    </p>
+
+                    <h2>Explore Your Dashboard</h2>
+
+                </div>
+
+
+                <span class="live-status">
+
+                    <span class="status-dot"></span>
+
+                    Campus Updates
+
+                </span>
+
+            </div>
+
+
+
+            <!-- ================= DASHBOARD CARDS ================= -->
+
+            <div class="card-container">
+
+
+                <!-- CARD 1: CAMPUS EVENTS -->
+
+                <article class="dashboard-card event-card" id="events">
+
+                    <img
+                        src="images/campus-events.jpeg"
+                        alt="Students participating in campus events"
+                        class="card-image"
+                        loading="lazy"
+                    >
+
+                    <div class="card-top">
+
+                        <div class="card-icon purple-icon">
+                            📅
+                        </div>
+
+                        <span class="card-label">
+                            EVENTS
+                        </span>
+
+                    </div>
+
+
+                    <h3>Campus Events</h3>
+
+                    <p>
+
+                        Discover upcoming workshops, cultural festivals,
+                        technical events and exciting campus activities.
+
+                    </p>
+
+
+                    <div class="card-info">
+
+                        <span>🎉 Upcoming Activities</span>
+
+                    </div>
+
+
+                    <a href="#event-details" class="card-link">
+
+                        Explore Events →
+
+                    </a>
+
+                </article>
+
+
+
+                <!-- CARD 2: STUDENT CLUBS -->
+
+                <article class="dashboard-card club-card" id="clubs">
+
+                    <img
+                        src="images/student-clubs.jpeg"
+                        alt="Students participating in university clubs"
+                        class="card-image"
+                        loading="lazy"
+                    >
+
+                    <div class="card-top">
+
+                        <div class="card-icon blue-icon">
+                            👥
+                        </div>
+
+                        <span class="card-label">
+                            COMMUNITY
+                        </span>
+
+                    </div>
+
+
+                    <h3>Student Clubs</h3>
+
+                    <p>
+
+                        Connect with like-minded students, join communities
+                        and explore your interests and talents.
+
+                    </p>
+
+
+                    <div class="card-info">
+
+                        <span>🤝 Join a Community</span>
+
+                    </div>
+
+
+                    <a href="#club-details" class="card-link">
+
+                        Explore Clubs →
+
+                    </a>
+
+                </article>
+
+
+
+                <!-- CARD 3: ANNOUNCEMENTS -->
+
+                <article class="dashboard-card announcement-card">
+
+                    <img
+                        src="images/announcements.jpeg"
+                        alt="University announcements and notice board"
+                        class="card-image"
+                        loading="lazy"
+                    >
+
+                    <div class="card-top">
+
+                        <div class="card-icon orange-icon">
+                            📢
+                        </div>
+
+                        <span class="card-label">
+                            IMPORTANT
+                        </span>
+
+                    </div>
+
+
+                    <h3>Announcements</h3>
+
+                    <p>
+
+                        Stay updated with examination schedules, holiday
+                        notices, academic news and university updates.
+
+                    </p>
+
+
+                    <div class="card-info">
+
+                        <span class="important">
+                            ● Important Updates
+                        </span>
+
+                    </div>
+
+
+                    <a href="#announcement-details" class="card-link">
+
+                        View Announcements →
+
+                    </a>
+
+                </article>
+
+
+
+                <!-- CARD 4: CAMPUS SERVICES -->
+
+                <article class="dashboard-card service-card" id="services">
+
+                    <img
+                        src="images/campus-services.jpeg"
+                        alt="Modern university campus facilities"
+                        class="card-image"
+                        loading="lazy"
+                    >
+
+                    <div class="card-top">
+
+                        <div class="card-icon green-icon">
+                            🏫
+                        </div>
+
+                        <span class="card-label">
+                            FACILITIES
+                        </span>
+
+                    </div>
+
+
+                    <h3>Campus Services</h3>
+
+                    <p>
+
+                        Access information about the library, transport,
+                        hostel facilities, laboratories and student support.
+
+                    </p>
+
+
+                    <div class="card-info">
+
+                        <span>✨ Student Support</span>
+
+                    </div>
+
+
+                    <a href="#service-details" class="card-link">
+
+                        Explore Services →
+
+                    </a>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+        
+        <!-- ================= STUDENT CLUBS SECTION ================= -->
+
+        <section id="clubs-section" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-subtitle">FIND YOUR COMMUNITY</p>
+                    <h2>Explore Student Clubs</h2>
+                </div>
+            </div>
+
+            <div class="club-grid">
+
+                <article class="content-card">
+                    <img src="images/coding-club.jpeg"
+                        alt="Students coding together"
+                        loading="lazy">
+                    <div class="content-card-body">
+                        <span class="content-tag">TECHNOLOGY</span>
+                        <h3>Coding Club</h3>
+                        <p>Learn programming, develop applications and collaborate on exciting coding projects.</p>
+                        <a href="#club-details" class="card-link">Explore Club →</a>
+                    </div>
+                </article>
+
+                <article class="content-card">
+                    <img src="images/tech-fest.jpeg"
+                        alt="Students working with robotics"
+                        loading="lazy">
+                    <div class="content-card-body">
+                        <span class="content-tag">INNOVATION</span>
+                        <h3>Robotics Club</h3>
+                        <p>Explore robotics, electronics, automation and innovative engineering projects.</p>
+                        <a href="#club-details" class="card-link">Explore Club →</a>
+                    </div>
+                </article>
+
+                <article class="content-card">
+                    <img src="images/student-clubs.jpeg"
+                        alt="Students participating in creative activities"
+                        loading="lazy">
+                    <div class="content-card-body">
+                        <span class="content-tag">CREATIVITY</span>
+                        <h3>Photography Club</h3>
+                        <p>Capture memorable campus moments and develop your photography skills.</p>
+                        <a href="#club-details" class="card-link">Explore Club →</a>
+                    </div>
+                </article>
+
+                <article class="content-card">
+                    <img src="images/campus-events.jpeg"
+                        alt="Students enjoying a cultural event"
+                        loading="lazy">
+                    <div class="content-card-body">
+                        <span class="content-tag">CULTURE</span>
+                        <h3>Cultural Club</h3>
+                        <p>Celebrate music, dance, festivals and cultural activities with fellow students.</p>
+                        <a href="#club-details" class="card-link">Explore Club →</a>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        
+        <!-- ================= CAMPUS SERVICES SECTION ================= -->
+
+        <section id="services-section" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-subtitle">SERVICES & FACILITIES</p>
+                    <h2>Explore Campus Services</h2>
+                </div>
+            </div>
+
+            <div class="service-grid">
+
+                <article class="service-box">
+                    <div class="service-icon">📚</div>
+                    <h3>Digital Library</h3>
+                    <p>Access digital books, research papers, journals and online learning resources.</p>
+                    <a href="#service-details" class="card-link">Explore Service →</a>
+                </article>
+
+                <article class="service-box">
+                    <div class="service-icon">🚌</div>
+                    <h3>Transportation</h3>
+                    <p>Find campus bus information, transport schedules and route details.</p>
+                    <a href="#service-details" class="card-link">Explore Service →</a>
+                </article>
+
+                <article class="service-box">
+                    <div class="service-icon">🏠</div>
+                    <h3>Hostel Facilities</h3>
+                    <p>Discover hostel accommodation, student facilities and residential information.</p>
+                    <a href="#service-details" class="card-link">Explore Service →</a>
+                </article>
+
+                <article class="service-box">
+                    <div class="service-icon">🎓</div>
+                    <h3>Student Support</h3>
+                    <p>Get information about academic assistance, counselling and student guidance.</p>
+                    <a href="#service-details" class="card-link">Explore Service →</a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ADDITIONAL INFORMATION ================= -->
+
+        <section class="info-section">
+
+
+            <div class="info-heading">
+
+                <p class="section-subtitle">
+                    STAY INFORMED
+                </p>
+
+                <h2>What's Happening on Campus?</h2>
+
+            </div>
+
+
+
+            <!-- INFORMATION GRID -->
+
+            <div class="info-grid">
+
+
+                <!-- TECHNICAL FEST -->
+
+                <article class="info-box" id="event-details">
+
+                    <img
+                        src="images/tech-fest.jpeg"
+                        alt="Students participating in a technical festival"
+                        class="info-image"
+                        loading="lazy"
+                    >
+
+                    <div>
+
+                        <h3>Technical Fest</h3>
+
+                        <p>
+                            Explore innovation, technology and creativity.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- TECH CLUB -->
+
+                <article class="info-box" id="club-details">
+
+                    <img
+                        src="images/coding-club.jpeg"
+                        alt="Students collaborating in a computer lab"
+                        class="info-image"
+                        loading="lazy"
+                    >
+
+                    <div>
+
+                        <h3>Tech Club</h3>
+
+                        <p>
+                            Learn coding and collaborate on projects.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ACADEMIC UPDATES -->
+
+                <article class="info-box" id="announcement-details">
+
+                    <img
+                        src="images/academic-updates.jpeg"
+                        alt="Student studying academic materials"
+                        class="info-image"
+                        loading="lazy"
+                    >
+
+                    <div>
+
+                        <h3>Academic Updates</h3>
+
+                        <p>
+                            Check important academic information.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- DIGITAL LIBRARY -->
+
+                <article class="info-box" id="service-details">
+
+                    <img
+                        src="images/digital-library.jpeg"
+                        alt="Modern university digital library"
+                        class="info-image"
+                        loading="lazy"
+                    >
+
+                    <div>
+
+                        <h3>Digital Library</h3>
+
+                        <p>
+                            Explore learning resources and study materials.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h3>🎓 Smart Campus Dashboard</h3>
+
+            <p>
+                Making campus life smarter, easier and more connected.
+            </p>
+
+            <p class="copyright">
+                © 2026 Smart Campus. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
